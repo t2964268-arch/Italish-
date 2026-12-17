@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#201b18">
+<title>ITALISH — Bags for every story</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement">FESTIVE EDIT • EXTRA 10% OFF ON PREPAID ORDERS</div>
+<header class="header">
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('show')">☰</button>
+  <a class="logo" href="#">ITALISH<span>.</span></a>
+  <div class="header-actions"><button aria-label="Search" onclick="document.getElementById('search').focus()">⌕</button><a href="#products" aria-label="Shop">♧</a><a href="#footer" aria-label="Contact">♡</a></div>
+</header>
+<nav class="nav">
+  <a href="#products">NEW ARRIVALS</a><a href="#products" data-filter="Women Handbags">WOMEN HANDBAGS</a>
+  <a href="#products" data-filter="Potli Bags">POTLI BAGS</a><a href="#products" data-filter="Sling Bags">SLING BAGS</a>
+  <a href="#products" data-filter="Laptop Bags">LAPTOP BAGS</a><a href="#products" data-filter="Combos">COMBOS</a>
+</nav>
+<main>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">THE NEW SEASON COLLECTION</p><h1>Carry a little<br><em>more you.</em></h1>
+  <p>Everyday favourites, statement pieces and little details that make an entrance.</p>
+  <a class="dark-button" href="#products">SHOP THE COLLECTION <span>→</span></a>
+  </div>
+  <div class="hero-art"><div class="hero-shape"></div><div class="hero-bag">ITALISH<br><small>THE BAG EDIT</small></div><div class="hero-caption">STYLE THAT<br>GOES PLACES</div></div>
+</section>
+<section class="benefits"><div>✧ Thoughtful styles</div><div>✧ Easy WhatsApp ordering</div><div>✧ Made for everyday moments</div></section>
+<section class="section" id="products">
+  <div class="section-head"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Shop the collection</h2></div><span id="count"></span></div>
+  <div class="toolbar"><input id="search" type="search" placeholder="Search bags, styles, colours…" aria-label="Search products"><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+  <div class="chips" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+<section class="newsletter"><p class="eyebrow">A NOTE FROM ITALISH</p><h2>Find your everyday favourite.</h2><p>Browse the edit, choose your bag and place your order with us on WhatsApp.</p><a href="#products" class="light-button">EXPLORE BAGS →</a></section>
+</main>
+<footer id="footer"><div><a class="logo footer-logo" href="#">ITALISH<span>.</span></a><p>Accessories for every day, every mood and every story.</p></div><div><b>SHOP</b><a href="#products">All bags</a><a href="#products">New arrivals</a><a href="#products">Best sellers</a></div><div><b>HELP</b><a href="https://wa.me/919461588804">WhatsApp support</a><span>Order support: WhatsApp</span></div><div class="copyright">© <span id="year"></span> ITALISH. All rights reserved.</div></footer>
+<div class="toast" id="toast">Opening WhatsApp…</div>
+<script src="script.js"></script>
+</body></html>
